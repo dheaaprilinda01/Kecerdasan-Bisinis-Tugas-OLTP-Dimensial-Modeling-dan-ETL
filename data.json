@@ -1,0 +1,123 @@
+{
+  "guest_data": {
+    "id": [1, 2],
+    "name": ["Budi", "Siti"],
+    "address": ["Kelayan", "Handil bakti"],
+    "telp": ["081234567890", "081298765432"],
+    "email": ["budi@gmail.com", "siti@gmail.com"],
+    "sex": ["L", "P"],
+    "identity_number": ["6300929282877", "6300929282870"]
+  },
+  "employee_data": {
+    "id": [1, 2, 3],
+    "name": ["Andi", "Dewi", "Rudi"],
+    "position": ["Resepsionis", "Housekeeper", "Teknisi"],
+    "department": ["Front Office", "Housekeeping", "Maintenance"],
+    "status": ["Active", "Active", "Active"]
+  },
+  "room_data": {
+    "id": [1, 2, 3],
+    "room_no": ["101", "102", "103"],
+    "room_type": ["Deluxe", "Suite", "Standard"],
+    "room_status": ["Available", "Occupied", "Maintenance"],
+    "rate": [500000.00, 1000000.00, 300000.00]
+  },
+  "supplier_data": {
+    "id": [1, 2],
+    "name": ["PT Maju Jaya", "CV Segar Abadi"],
+    "telp": ["021888111", "021777222"],
+    "address": ["martapura", "banajrmasin"],
+    "email": ["majujaya@gmail.com", "segarabadi@gmail.com"]
+  },
+  "item_data": {
+    "id": [1, 2, 3, 4, 5],
+    "name": ["Sabun Cair", "Handuk", "Air Mineral 600ml", "Nasi Goreng Spesial", "Kopi Hitam"],
+    "category": ["Perlengkapan Kamar", "Perlengkapan Kamar", "Minuman","Makanan", "Minuman"],
+    "stock": [50, 20, 100, 30, 80],
+    "unit": ["Botol", "Lembar", "Botol", "Porsi", "Cangkir"],
+    "price_unit": [15000, 40000, 5000, 45000, 15000]
+  },
+  "menu_data": {
+    "id": [1, 2, 3],
+    "item_id": [3, 4, 5],
+    "name": ["Air Mineral 600ml", "Nasi Goreng Spesial", "Kopi Hitam"],
+    "category": ["Minuman", "Makanan", "Minuman"],
+    "price": [10000, 45000, 15000]
+  },
+  "reservation_data": {
+    "id": [1, 2],
+    "guest_id": [1, 2],
+    "room_id": [1, 2],
+    "check_in_date": ["2025-10-01 14:00:00", "2025-10-02 15:00:00"],
+    "check_out_date": ["2025-10-03 12:00:00", "2025-10-05 11:00:00"],
+    "reservation_status": ["Confirmed", "Pending"],
+    "payment_method": ["Kartu Kredit", "Transfer Bank"]
+  },
+  "transaction_data": {
+    "id": [1],
+    "reservation_id": [1],
+    "checkin_time": ["2025-10-01 14:00:00"],
+    "checkout_time": ["2025-10-03 12:00:00"],
+    "tax": [50000],
+    "discount": [0],
+    "payment_total": [1050000],
+    "payment_status": ["Paid"]
+  },
+  "invoice_data": {
+    "id": [1],
+    "guest_id": [1],
+    "transaction_id": [1],
+    "date": ["2025-10-03"],
+    "total": [1050000],
+    "status": ["Paid"]
+  },
+  "payment_data": {
+    "id": [1],
+    "invoice_id": [1],
+    "method": ["Kartu Kredit"],
+    "total": [1050000],
+    "payment_date": ["2025-10-03 12:05:00"]
+  },
+  "fnb_order_data": {
+    "id": [1, 2],
+    "guest_id": [1, 2],
+    "menu_id": [2, 3],
+    "total": [2, 1],
+    "price_total": [90000, 15000],
+    "status": ["Served", "Preparing"]
+  },
+  "housekeeping_data": {
+    "id": [1],
+    "room_id": [1],
+    "employee_id": [2],
+    "clean_status": ["Cleaned"],
+    "cleaning_time": ["2025-10-03 09:00:00"]
+  },
+  "maintenance_data": {
+    "id": [1],
+    "room_id": [3],
+    "employee_id": [3],
+    "item_id": [2],
+    "maintenance_type": ["Perbaikan"],
+    "description": ["Penggantian handuk rusak"],
+    "maintenance_status": ["Completed"],
+    "price": [40000]
+  },
+  "payroll_data": {
+    "id": [1, 2],
+    "employee_id": [1, 2],
+    "month": ["September 2025", "September 2025"],
+    "salary": [5000000, 4000000],
+    "bonus": [500000, 300000],
+    "wage_deduction": [0, 0],
+    "salary_total": [5500000, 4300000]
+  },
+  "purchase_data": {
+    "id": [1, 2],
+    "supplier_id": [1, 2],
+    "item_id": [1, 3],
+    "total": [100, 200],
+    "price_total": [1500000.00, 1000000.00],
+    "date": ["2025-09-25 10:00:00", "2025-09-26 11:00:00"]
+  }
+}

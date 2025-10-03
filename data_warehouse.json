@@ -1,0 +1,304 @@
+{
+  "dim_date": [
+    {
+      "date_id": 1,
+      "date_value": "2025-10-01",
+      "day": 1,
+      "month": 10,
+      "quarter": 4,
+      "year": 2025,
+      "weekday": "Wednesday"
+    },
+    {
+      "date_id": 2,
+      "date_value": "2025-10-03",
+      "day": 3,
+      "month": 10,
+      "quarter": 4,
+      "year": 2025,
+      "weekday": "Friday"
+    },
+    {
+      "date_id": 3,
+      "date_value": "2025-10-02",
+      "day": 2,
+      "month": 10,
+      "quarter": 4,
+      "year": 2025,
+      "weekday": "Thursday"
+    },
+    {
+      "date_id": 4,
+      "date_value": "2025-10-05",
+      "day": 5,
+      "month": 10,
+      "quarter": 4,
+      "year": 2025,
+      "weekday": "Sunday"
+    },
+    {
+      "date_id": 5,
+      "date_value": "2025-08-31",
+      "day": 31,
+      "month": 8,
+      "quarter": 3,
+      "year": 2025,
+      "weekday": "Sunday"
+    },
+    {
+      "date_id": 6,
+      "date_value": "2025-09-25",
+      "day": 25,
+      "month": 9,
+      "quarter": 3,
+      "year": 2025,
+      "weekday": "Thursday"
+    },
+    {
+      "date_id": 7,
+      "date_value": "2025-09-26",
+      "day": 26,
+      "month": 9,
+      "quarter": 3,
+      "year": 2025,
+      "weekday": "Friday"
+    }
+  ],
+  "dim_guest": [
+    {
+      "id": 1,
+      "name": "Budi",
+      "address": "Kelayan",
+      "telp": "081234567890",
+      "email": "budi@gmail.com",
+      "sex": "L",
+      "identity_number": "6300929282877"
+    },
+    {
+      "id": 2,
+      "name": "Siti",
+      "address": "Handil bakti",
+      "telp": "081298765432",
+      "email": "siti@gmail.com",
+      "sex": "P",
+      "identity_number": "6300929282870"
+    }
+  ],
+  "dim_employee": [
+    {
+      "id": 1,
+      "name": "Andi",
+      "position": "Resepsionis",
+      "department": "Front Office",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Dewi",
+      "position": "Housekeeper",
+      "department": "Housekeeping",
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Rudi",
+      "position": "Teknisi",
+      "department": "Maintenance",
+      "status": "Active"
+    }
+  ],
+  "dim_room": [
+    {
+      "id": 1,
+      "room_no": "101",
+      "room_type": "Deluxe",
+      "room_status": "Available",
+      "rate": 500000
+    },
+    {
+      "id": 2,
+      "room_no": "102",
+      "room_type": "Suite",
+      "room_status": "Occupied",
+      "rate": 1000000
+    },
+    {
+      "id": 3,
+      "room_no": "103",
+      "room_type": "Standard",
+      "room_status": "Maintenance",
+      "rate": 300000
+    }
+  ],
+  "dim_supplier": [
+    {
+      "id": 1,
+      "name": "PT Maju Jaya",
+      "telp": "021888111",
+      "address": "martapura",
+      "email": "majujaya@gmail.com"
+    },
+    {
+      "id": 2,
+      "name": "CV Segar Abadi",
+      "telp": "021777222",
+      "address": "banajrmasin",
+      "email": "segarabadi@gmail.com"
+    }
+  ],
+  "dim_item": [
+    {
+      "id": 1,
+      "name": "Sabun Cair",
+      "category": "Perlengkapan Kamar",
+      "stock": 50,
+      "unit": "Botol",
+      "price_unit": 15000
+    },
+    {
+      "id": 2,
+      "name": "Handuk",
+      "category": "Perlengkapan Kamar",
+      "stock": 20,
+      "unit": "Lembar",
+      "price_unit": 40000
+    },
+    {
+      "id": 3,
+      "name": "Air Mineral 600ml",
+      "category": "Minuman",
+      "stock": 100,
+      "unit": "Botol",
+      "price_unit": 5000
+    },
+    {
+      "id": 4,
+      "name": "Nasi Goreng Spesial",
+      "category": "Makanan",
+      "stock": 30,
+      "unit": "Porsi",
+      "price_unit": 45000
+    },
+    {
+      "id": 5,
+      "name": "Kopi Hitam",
+      "category": "Minuman",
+      "stock": 80,
+      "unit": "Cangkir",
+      "price_unit": 15000
+    }
+  ],
+  "dim_menu": [
+    {
+      "id": 1,
+      "item_id": 3,
+      "name": "Air Mineral 600ml",
+      "category": "Minuman",
+      "price": 10000
+    },
+    {
+      "id": 2,
+      "item_id": 4,
+      "name": "Nasi Goreng Spesial",
+      "category": "Makanan",
+      "price": 45000
+    },
+    {
+      "id": 3,
+      "item_id": 5,
+      "name": "Kopi Hitam",
+      "category": "Minuman",
+      "price": 15000
+    }
+  ],
+  "fact_reservation": [
+    {
+      "reservation_id": 1,
+      "guest_id": 1,
+      "room_id": 1,
+      "check_in_date_id": 1,
+      "check_out_date_id": 2,
+      "reservation_status": "Confirmed",
+      "payment_method": "Kartu Kredit"
+    },
+    {
+      "reservation_id": 2,
+      "guest_id": 2,
+      "room_id": 2,
+      "check_in_date_id": 3,
+      "check_out_date_id": 4,
+      "reservation_status": "Pending",
+      "payment_method": "Transfer Bank"
+    }
+  ],
+  "fact_transaction": [
+    {
+      "transaction_id": 1,
+      "reservation_id": 1,
+      "checkin_date_id": 1,
+      "checkout_date_id": 2,
+      "tax": 50000,
+      "discount": 0,
+      "payment_total": 1050000,
+      "payment_status": "Paid"
+    }
+  ],
+  "fact_fnb_order": [
+    {
+      "order_id": 1,
+      "guest_id": 1,
+      "menu_id": 2,
+      "order_date_id": 2,
+      "total": 2,
+      "price_total": 90000,
+      "status": "Served"
+    },
+    {
+      "order_id": 2,
+      "guest_id": 2,
+      "menu_id": 3,
+      "order_date_id": 2,
+      "total": 1,
+      "price_total": 15000,
+      "status": "Preparing"
+    }
+  ],
+  "fact_payroll": [
+    {
+      "payroll_id": 1,
+      "employee_id": 1,
+      "month_id": 5,
+      "salary": 5000000,
+      "bonus": 500000,
+      "wage_deduction": 0,
+      "salary_total": 5500000
+    },
+    {
+      "payroll_id": 2,
+      "employee_id": 2,
+      "month_id": 5,
+      "salary": 4000000,
+      "bonus": 300000,
+      "wage_deduction": 0,
+      "salary_total": 4300000
+    }
+  ],
+  "fact_purchase": [
+    {
+      "purchase_id": 1,
+      "supplier_id": 1,
+      "item_id": 1,
+      "date_id": 6,
+      "total": 100,
+      "price_total": 1500000
+    },
+    {
+      "purchase_id": 2,
+      "supplier_id": 2,
+      "item_id": 3,
+      "date_id": 7,
+      "total": 200,
+      "price_total": 1000000
+    }
+  ]
+}
